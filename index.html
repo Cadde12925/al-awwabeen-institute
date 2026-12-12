@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al-Awwabeen Institute | Qur’an Learning</title>
+<meta name="description" content="Online Qur’an learning for children and adults with Al-Awwabeen Institute.">
+<style>
+:root{--navy:#092653;--gold:#d6a52c;--cream:#fbf8ef;--ink:#17243a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}header{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{font-weight:800;font-size:1.25rem}.brand span{display:block;color:#f3cf72;font-size:.8rem;font-weight:500}.call{background:var(--gold);color:#10264a;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}.hero{background:linear-gradient(120deg,#092653,#17477c);color:white;padding:70px 7%;text-align:center}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:0 auto 18px;max-width:850px}.hero p{max-width:680px;margin:0 auto 26px;font-size:1.1rem;color:#edf2fa}.button{display:inline-block;background:var(--gold);color:#10264a;text-decoration:none;padding:20px 36px;border-radius:12px;font-weight:900;font-size:1.25rem;box-shadow:0 5px 0 #98701c;margin:12px 0}.button:hover{transform:translateY(-1px)}.wrap{max-width:1050px;margin:auto;padding:48px 7%}.wrap h2{text-align:center;color:var(--navy);font-size:2rem;margin:0 0 10px}.intro{text-align:center;max-width:700px;margin:0 auto 28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:var(--cream);border:1px solid #eee2c2;border-radius:12px;padding:22px}.card h3{color:var(--navy);margin-top:0}.steps{background:#f4f7fb}.contact{background:var(--navy);color:white;text-align:center;padding:50px 7%}.contact h2{color:white}.contact p{margin:8px}.contact a{color:#ffda7a;font-weight:800}.formbox{max-width:680px;margin:25px auto 0;background:white;color:var(--ink);padding:24px;border-radius:14px;text-align:left}.formbox label{display:block;font-weight:700;margin:12px 0 5px}.formbox input,.formbox select,.formbox textarea{width:100%;padding:12px;border:1px solid #ccd3df;border-radius:8px;font-size:1rem}.submit{width:100%;border:0;background:var(--gold);color:#10264a;font-size:1.1rem;font-weight:900;padding:16px;border-radius:9px;margin-top:18px;cursor:pointer}.note{font-size:.9rem;color:#596579}.foot{text-align:center;padding:18px;color:#667085;font-size:.9rem}
+</style></head>
+<body>
+<header><div class="brand">AL-AWWABEEN INSTITUTE<span>Online Qur’an Learning</span></div><a class="call" href="tel:0683775826">Call: 0683775826</a></header>
+<section class="hero"><h1>Begin Your Journey with the Holy Qur’an</h1><p>Online Qur’an lessons for children and adults. Learn at your level with direct guidance from the institute’s teacher.</p><a class="button" href="#register">REGISTER NOW</a><p class="note" style="color:#edf2fa">Student registration is open.</p></section>
+<section class="wrap"><h2>Our Qur’an Programme</h2><p class="intro">Start from your current level and learn step by step.</p><div class="grid">
+<div class="card"><h3>Qur’an Reading</h3><p>Build confidence in reading the Qur’an correctly, beginning with the basics where needed.</p></div>
+<div class="card"><h3>Tajweed</h3><p>Learn essential rules of recitation and practise applying them during lessons.</p></div>
+<div class="card"><h3>Memorisation</h3><p>Follow a manageable memorisation and revision plan suited to your level.</p></div>
+<div class="card"><h3>Personal Follow-up</h3><p>Receive guidance on lessons, attendance and learning progress directly from the teacher.</p></div>
+</div></section>
+<section class="wrap steps"><h2>How to Join</h2><div class="grid"><div class="card"><h3>1. Register</h3><p>Complete the student registration form below.</p></div><div class="card"><h3>2. Level Assessment</h3><p>The teacher will contact you to discuss the learner’s current Qur’an level.</p></div><div class="card"><h3>3. Start Learning</h3><p>Agree on a lesson time and begin your classes.</p></div></div><p class="intro"><strong>Teaching:</strong> Lessons are currently delivered by one teacher, the institute’s founder.</p></section>
+<section class="contact" id="register"><h2>Student Registration</h2><p>Complete this form to send your registration request directly to the institute by WhatsApp.</p>
+<form class="formbox" onsubmit="sendRegistration(event)">
+<label for="student">Student’s full name</label><input id="student" required placeholder="Enter full name">
+<label for="age">Student’s age</label><input id="age" required type="number" min="3" max="100" placeholder="Age">
+<label for="country">Country</label><input id="country" required placeholder="Country of residence">
+<label for="level">Current Qur’an level</label><select id="level" required><option value="">Choose your level</option><option>Beginner — learning Arabic letters</option><option>Can read slowly</option><option>Can read and wants Tajweed</option><option>Wants to memorise Qur’an</option><option>Needs revision</option></select>
+<label for="classType">Preferred class type</label><select id="classType" required><option value="">Choose class type</option><option>One-to-one</option><option>Small group</option><option>Either is suitable</option></select>
+<label for="availability">Preferred lesson time</label><input id="availability" placeholder="Days and times (include your time zone)" required>
+<label for="guardian">Parent/guardian name (if student is under 18)</label><input id="guardian" placeholder="Parent or guardian name">
+<label for="extra">Additional message (optional)</label><textarea id="extra" rows="3" placeholder="Any useful information"></textarea>
+<button class="submit" type="submit">SEND REGISTRATION VIA WHATSAPP</button><p class="note">Your form will open WhatsApp with the details for you to send. Registration is not complete until the institute confirms it.</p>
+</form></section>
+<footer class="foot">© Al-Awwabeen Institute | Online Qur’an Learning</footer>
+<script>
+function sendRegistration(e){e.preventDefault();const fields=[['Student name',document.getElementById('student').value],['Age',document.getElementById('age').value],['Country',document.getElementById('country').value],['Qur’an level',document.getElementById('level').value],['Preferred class',document.getElementById('classType').value],['Availability',document.getElementById('availability').value],['Parent/guardian',document.getElementById('guardian').value||'Not provided'],['Additional message',document.getElementById('extra').value||'None']];const msg='Assalamu alaykum. I would like to register with Al-Awwabeen Institute.\n\n'+fields.map(x=>x[0]+': '+x[1]).join('\n');window.open('https://wa.me/252683775826?text='+encodeURIComponent(msg),'_blank');}
+</script>
+</body></html>
